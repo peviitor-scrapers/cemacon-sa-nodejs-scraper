@@ -10,11 +10,11 @@
 | Location | JUD. SĂLAJ, SAT RECEA COM. VÂRŞOLŢ, RECEA |
 | Website | [https://cemacon.ro](https://cemacon.ro) |
 | Careers | [https://cemacon.ro/cariere/](https://cemacon.ro/cariere/) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
-## Current Job Listings (10)
+## Current Job Listings (11)
 
-_Generated: 2026-12-03T06:02:48.913Z_
+_Generated: 2026-12-04T14:12:16.580Z_
 
 ### Electrician Biharia
 
@@ -63,6 +63,12 @@ _Generated: 2026-12-03T06:02:48.913Z_
 - **URL:** [https://cemacon.ro/cariere/electrician-productie/](https://cemacon.ro/cariere/electrician-productie/)
 - **Work Mode:** on-site
 - **Location:** Cluj-Napoca
+- **Status:** scraped
+
+### OPERATOR LA ROBOTI INDUSTRIALI
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3462976](https://mediere.anofm.ro/app/module/mediere/job/3462976)
+- **Location:** BIHARIA
 - **Status:** scraped
 
 ### ELECTRICIAN DE ÎNTRETINERE ÎN CONSTRUCTII
