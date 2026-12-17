@@ -10,11 +10,11 @@
 | Location | JUD. SĂLAJ, SAT RECEA COM. VÂRŞOLŢ, RECEA |
 | Website | [https://cemacon.ro](https://cemacon.ro) |
 | Careers | [https://cemacon.ro/cariere/](https://cemacon.ro/cariere/) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
-## Current Job Listings (16)
+## Current Job Listings (14)
 
-_Generated: 2026-12-16T16:37:06.028Z_
+_Generated: 2026-12-17T12:14:13.238Z_
 
 ### Electrician Biharia
 
@@ -71,12 +71,6 @@ _Generated: 2026-12-16T16:37:06.028Z_
 - **Location:** CLUJ-NAPOCA
 - **Status:** scraped
 
-### SPECIALIST ÎN FORMARE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3466309](https://mediere.anofm.ro/app/module/mediere/job/3466309)
-- **Location:** CLUJ-NAPOCA
-- **Status:** scraped
-
 ### OPERATOR LA ROBOTI INDUSTRIALI
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3466251](https://mediere.anofm.ro/app/module/mediere/job/3466251)
@@ -86,12 +80,6 @@ _Generated: 2026-12-16T16:37:06.028Z_
 ### SEF SCHIMB
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3466234](https://mediere.anofm.ro/app/module/mediere/job/3466234)
-- **Location:** BIHARIA
-- **Status:** scraped
-
-### SEF FORMATIE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3466203](https://mediere.anofm.ro/app/module/mediere/job/3466203)
 - **Location:** BIHARIA
 - **Status:** scraped
 
