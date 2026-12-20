@@ -10,11 +10,11 @@
 | Location | JUD. SĂLAJ, SAT RECEA COM. VÂRŞOLŢ, RECEA |
 | Website | [https://cemacon.ro](https://cemacon.ro) |
 | Careers | [https://cemacon.ro/cariere/](https://cemacon.ro/cariere/) |
-| Last Scraped | 2026-12-19 |
+| Last Scraped | 2026-12-20 |
 
 ## Current Job Listings (17)
 
-_Generated: 2026-12-19T11:22:43.933Z_
+_Generated: 2026-12-20T11:29:33.154Z_
 
 ### HR Specialist –Recrutare, Formare si Dezvoltare – locatie Cluj Napoca
 
