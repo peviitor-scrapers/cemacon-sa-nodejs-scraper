@@ -10,11 +10,11 @@
 | Location | JUD. SĂLAJ, SAT RECEA COM. VÂRŞOLŢ, RECEA |
 | Website | [https://cemacon.ro](https://cemacon.ro) |
 | Careers | [https://cemacon.ro/cariere/](https://cemacon.ro/cariere/) |
-| Last Scraped | 2026-12-30 |
+| Last Scraped | 2026-12-31 |
 
-## Current Job Listings (17)
+## Current Job Listings (18)
 
-_Generated: 2026-12-30T13:31:58.094Z_
+_Generated: 2026-12-31T13:47:15.131Z_
 
 ### HR Specialist –Recrutare, Formare si Dezvoltare – locatie Cluj Napoca
 
@@ -123,5 +123,11 @@ _Generated: 2026-12-30T13:31:58.094Z_
 ### GESTIONAR DEPOZIT
 
 - **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3455671](https://mediere.anofm.ro/app/module/mediere/job/3455671)
+- **Location:** BIHARIA
+- **Status:** scraped
+
+### INGINER AUTOMATIST
+
+- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3438464](https://mediere.anofm.ro/app/module/mediere/job/3438464)
 - **Location:** BIHARIA
 - **Status:** scraped
